@@ -1,0 +1,28 @@
+<!DOCTYPE html> 
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Построение графиков</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+        <h1>Построение графиков</h1>
+        <div class="form-section">
+        <label for="dataInput">Введите данные (через запятую):</label>
+        <input type="text" id="dataInput" placeholder="Пример: 1, 4, 5">
+        <label for="chartType">Выберите тип графика:</label>
+        <select id="chartType">
+        <option value="line">Линейный график</option>
+        <option value="bar">Столбчатый график</option>
+    </select>
+    <button id="buildBtn">Построить график</button>
+</div>
+<div class="chart-section">
+    <canvas id="myChart"></canvas>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+   
